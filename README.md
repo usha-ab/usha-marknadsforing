@@ -8,7 +8,8 @@ Offentligt arbetsrepo för Usha AB:s marknadsföring: strategi, innehållsplaner
 
 | Mapp | Innehåll |
 |---|---|
-| `docs/` | Arbetsrutin, innehållskalender, strategi, värdekarta för The Lab, UTM-rutin |
+| `projekt/` | **En mapp per projekt**: The Lab, The Showdown, Plattformen. Börja i `projekt/README.md` |
+| `docs/` | Det som delas: arbetsrutin, innehållskalender, strategi, checklista, UTM-rutin |
 | `copy/outreach/` | Mallar för kontakt med arrangörer och kreatörer (EN/SV/ES) |
 | `copy/affiliate/` | Partnerprogrammet: erbjudandet i klartext (SV/EN/ES) och prompten för personliga erbjudanden |
 | `copy/instagram/` | Bio, inläggsmallar, hashtags |
@@ -24,7 +25,7 @@ Se `media/README.md` för filregler.
 1. **Bara mallar och publicerat material.** Riktig korrespondens med namngivna personer stannar i Gmail och CRM. Här ligger mallarna.
 2. **Bara personer som sagt ja.** Bilder, video och ljud med identifierbara gäster läggs upp först när samtycke finns (fråga i dörren, skylt "vi filmar i kväll").
 3. **Inga hemligheter.** Inga nycklar, tokens, personnummer, telefonnummer till privatpersoner.
-4. **Inga påhittade siffror.** Medlemskapet är gratis under betan men provisionen på försäljning (3–15 %) finns; rabatter är avstängda; klippkort kostar 600/800 kr; partnerprogrammet ger 30 % / 1 mån premium / 50 kr.
+4. **Inga påhittade siffror.** Kontot är gratis. Den som säljer betalar 3,5 % + 3,50 kr per biljett. Partnerprogrammet ger 30 % i 12 månader. Kolla aktuella priser på usha.se innan du skriver dem.
 5. **Namn:** bolaget heter Usha AB, plattformen Usha Platform. Aldrig "Usch-Ja!".
 
 ## Arbetssätt

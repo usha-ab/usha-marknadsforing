@@ -11,11 +11,11 @@ Senast uppdaterad: 2026-10-07, ur WhatsApp-utbytet 2 oktober.
 
 ## Bestämt
 
-| Vad | Format | Kanal | När | Vem |
-|---|---|---|---|---|
-| Så köper du biljett + vad Usha Platform är | Skärminspelning med rutor, ljudeffekter och voice-over av Pablo | Instagram | *datum saknas* | Mariana klipper, Pablo spelar in VO |
-| 5 snabba | Kort intervju med gästinstruktör eller Pablo | Instagram | *datum saknas* | Mariana |
-| Victoria reveal | Minimalistisk design | Instagram | *dag ej beslutad, se Öppet* | Mariana |
+| Projekt | Vad | Format | Kanal | När | Vem |
+|---|---|---|---|---|---|
+| Plattformen | Så köper du biljett + vad Usha Platform är | Skärminspelning med rutor, ljudeffekter och voice-over av Pablo | Instagram | *datum saknas* | Mariana klipper, Pablo spelar in VO |
+| The Lab | 5 snabba | Kort intervju med gästinstruktör eller Pablo | Instagram | *datum saknas* | Mariana |
+| The Lab | Victoria reveal | Minimalistisk design | Instagram | *dag ej beslutad, se Öppet* | Mariana |
 
 Pablo om skärminspelningen (2 okt): *"idén är bra med skärminspelning… jag
 tycker om ljudeffekter, och visual overview är nice."*
